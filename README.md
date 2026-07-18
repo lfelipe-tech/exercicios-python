@@ -4,7 +4,7 @@ Exercícios em Python
 
 🟢 Iniciante (laços simples, lógica básica)
 
-- aula_13.py, aula_13_2.py — exercícios de range
+
 - calcule_soma.py, numeros_pares.py — múltiplos/pares com range
 - contagem_regressiva.py
 - tabuada.py
